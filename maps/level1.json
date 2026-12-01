@@ -1,0 +1,5293 @@
+{
+    "tile_size": 50,
+    "columns": 760,
+    "rows": 240,
+    "ground_top": 575,
+    "tiles": [
+        {
+            "column": 22,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 23,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 35,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 36,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 37,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 38,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 39,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 40,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 41,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 41,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 42,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 43,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 44,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 45,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 45,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 45,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 65,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 66,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 67,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 68,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 69,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 70,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 71,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 72,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 73,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 74,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 75,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 77,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 76,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 78,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 79,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 80,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 81,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 83,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 82,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 84,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 85,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 86,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 81,
+            "layer": 1,
+            "type": "spike"
+        },
+        {
+            "column": 87,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 88,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 89,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 90,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 90,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 91,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 92,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 93,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 94,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 95,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 96,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 97,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 98,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 99,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 100,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 101,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 102,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 103,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 103,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 97,
+            "layer": 2,
+            "type": "spike"
+        },
+        {
+            "column": 96,
+            "layer": 2,
+            "type": "spike"
+        },
+        {
+            "column": 104,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 105,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 106,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 107,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 108,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 109,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 110,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 111,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 112,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 113,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 114,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 115,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 116,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 117,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 118,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 107,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 111,
+            "layer": 3,
+            "type": "slabup"
+        },
+        {
+            "column": 115,
+            "layer": 4,
+            "type": "slabup"
+        },
+        {
+            "column": 119,
+            "layer": 5,
+            "type": "slabup"
+        },
+        {
+            "column": 119,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 123,
+            "layer": 6,
+            "type": "slabup"
+        },
+        {
+            "column": 120,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 121,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 122,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 123,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 125,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 124,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 126,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 129,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 129,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 129,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 129,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 129,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 127,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 128,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 129,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 127,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 128,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 130,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 131,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 132,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 133,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 134,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 135,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 136,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 134,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 133,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 135,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 136,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 137,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 138,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 139,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 140,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 141,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 142,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 143,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 144,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 141,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 143,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 142,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 144,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 134,
+            "layer": 7,
+            "type": "slabup"
+        },
+        {
+            "column": 135,
+            "layer": 7,
+            "type": "slabup"
+        },
+        {
+            "column": 142,
+            "layer": 7,
+            "type": "slabup"
+        },
+        {
+            "column": 143,
+            "layer": 7,
+            "type": "slabup"
+        },
+        {
+            "column": 145,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 146,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 147,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 148,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 148,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 149,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 150,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 151,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 152,
+            "layer": 6,
+            "type": "slabup"
+        },
+        {
+            "column": 153,
+            "layer": 6,
+            "type": "slabup"
+        },
+        {
+            "column": 155,
+            "layer": 6,
+            "type": "slabup"
+        },
+        {
+            "column": 154,
+            "layer": 6,
+            "type": "slabup"
+        },
+        {
+            "column": 152,
+            "layer": 7,
+            "type": "spike"
+        },
+        {
+            "column": 153,
+            "layer": 7,
+            "type": "spike"
+        },
+        {
+            "column": 154,
+            "layer": 7,
+            "type": "spike"
+        },
+        {
+            "column": 155,
+            "layer": 7,
+            "type": "spike"
+        },
+        {
+            "column": 152,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 153,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 154,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 155,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 156,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 157,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 158,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 159,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 159,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 160,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 161,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 162,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 163,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 163,
+            "layer": 6,
+            "type": "spike"
+        },
+        {
+            "column": 163,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 163,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 164,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 164,
+            "layer": 4,
+            "type": "spike"
+        },
+        {
+            "column": 165,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 166,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 167,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 168,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 169,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 169,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 169,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 169,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 170,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 171,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 172,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 173,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 176,
+            "layer": 3,
+            "type": "slabup"
+        },
+        {
+            "column": 177,
+            "layer": 3,
+            "type": "slabup"
+        },
+        {
+            "column": 178,
+            "layer": 3,
+            "type": "slabup"
+        },
+        {
+            "column": 179,
+            "layer": 3,
+            "type": "slabup"
+        },
+        {
+            "column": 179,
+            "layer": 4,
+            "type": "spike"
+        },
+        {
+            "column": 181,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 182,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 183,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 184,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 185,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 186,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 187,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 187,
+            "layer": 3,
+            "type": "spike"
+        },
+        {
+            "column": 189,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 190,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 191,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 192,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 193,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 197,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 201,
+            "layer": 3,
+            "type": "slabup"
+        },
+        {
+            "column": 205,
+            "layer": 4,
+            "type": "slabup"
+        },
+        {
+            "column": 209,
+            "layer": 5,
+            "type": "slabup"
+        },
+        {
+            "column": 213,
+            "layer": 6,
+            "type": "slabup"
+        },
+        {
+            "column": 217,
+            "layer": 7,
+            "type": "slabup"
+        },
+        {
+            "column": 217,
+            "layer": 8,
+            "type": "spike"
+        },
+        {
+            "column": 215,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 216,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 217,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 218,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 219,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 220,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 221,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 222,
+            "layer": 11,
+            "type": "block"
+        },
+        {
+            "column": 223,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 224,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 225,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 226,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 227,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 227,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 223,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 224,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 225,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 226,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 227,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 170,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 171,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 172,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 174,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 173,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 176,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 175,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 177,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 178,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 179,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 181,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 182,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 180,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 183,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 184,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 185,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 186,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 187,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 188,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 189,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 191,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 190,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 192,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 193,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 194,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 195,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 196,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 197,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 198,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 199,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 200,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 201,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 202,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 203,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 204,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 206,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 205,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 208,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 207,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 209,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 210,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 211,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 212,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 213,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 214,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 215,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 216,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 217,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 218,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 219,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 220,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 221,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 228,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 229,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 230,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 231,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 232,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 233,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 234,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 235,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 236,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 237,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 238,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 239,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 240,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 240,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 228,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 229,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 230,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 231,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 232,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 233,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 234,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 235,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 236,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 237,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 238,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 239,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 240,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 241,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 242,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 244,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 243,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 11,
+            "type": "block"
+        },
+        {
+            "column": 241,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 242,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 243,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 244,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 245,
+            "layer": 5,
+            "type": "slabup"
+        },
+        {
+            "column": 270,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 270,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 270,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 247,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 246,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 248,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 249,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 250,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 252,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 251,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 253,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 254,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 255,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 257,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 258,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 256,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 260,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 259,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 261,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 263,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 264,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 262,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 266,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 265,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 267,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 268,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 269,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 270,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 271,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 272,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 273,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 275,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 276,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 274,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 277,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 278,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 279,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 280,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 281,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 282,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 284,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 283,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 284,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 285,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 286,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 287,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 288,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 284,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 289,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 290,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 292,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 291,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 294,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 293,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 296,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 295,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 298,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 297,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 300,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 299,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 302,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 303,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 301,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 304,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 307,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 308,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 305,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 306,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 285,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 287,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 286,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 288,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 289,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 290,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 291,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 292,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 293,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 294,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 295,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 296,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 297,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 298,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 285,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 286,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 287,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 288,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 289,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 290,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 291,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 292,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 293,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 294,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 295,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 296,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 297,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 298,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 299,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 299,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 309,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 310,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 311,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 312,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 314,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 313,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 315,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 317,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 316,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 311,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 311,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 312,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 313,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 314,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 315,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 318,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 319,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 320,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 322,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 321,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 323,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 328,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 331,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 324,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 327,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 325,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 326,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 329,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 330,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 332,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 333,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 323,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 323,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 324,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 325,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 326,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 327,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 334,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 335,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 338,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 336,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 337,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 339,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 341,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 340,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 342,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 343,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 332,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 333,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 334,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 335,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 336,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 337,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 344,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 345,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 346,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 347,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 348,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 349,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 350,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 351,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 352,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 353,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 338,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 338,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 339,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 340,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 341,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 342,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 343,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 344,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 344,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 344,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 354,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 355,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 356,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 357,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 360,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 359,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 358,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 362,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 363,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 361,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 352,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 353,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 354,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 355,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 356,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 357,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 358,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 358,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 358,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 358,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 364,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 365,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 366,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 367,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 369,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 371,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 368,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 370,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 372,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 359,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 360,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 362,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 361,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 363,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 364,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 365,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 366,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 367,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 368,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 369,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 370,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 371,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 372,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 372,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 372,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 372,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 372,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 372,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 374,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 373,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 375,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 376,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 377,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 378,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 379,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 380,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 381,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 382,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 383,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 384,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 385,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 11,
+            "type": "block"
+        },
+        {
+            "column": 373,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 375,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 374,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 376,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 377,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 378,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 379,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 381,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 380,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 382,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 383,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 384,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 385,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 386,
+            "layer": 5,
+            "type": "slabup"
+        },
+        {
+            "column": 387,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 388,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 389,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 391,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 390,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 392,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 393,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 394,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 395,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 396,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 397,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 398,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 399,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 400,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 400,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 401,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 402,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 403,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 404,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 404,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 404,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 405,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 406,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 407,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 408,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 408,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 408,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 408,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 409,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 410,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 411,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 412,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 412,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 413,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 414,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 415,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 416,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 416,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 412,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 416,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 416,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 416,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 417,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 418,
+            "layer": 9,
+            "type": "spikeR"
+        },
+        {
+            "column": 417,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 418,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 419,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 420,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 421,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 422,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 423,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 423,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 424,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 425,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 426,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 427,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 427,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 427,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 428,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 430,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 429,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 431,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 431,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 431,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 431,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 432,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 433,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 434,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 435,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 435,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 435,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 435,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 435,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 436,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 437,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 438,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 439,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 439,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 439,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 439,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 439,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 439,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 440,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 441,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 442,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 443,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 443,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 443,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 443,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 443,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 443,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 443,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 444,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 445,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 446,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 447,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 447,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 447,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 447,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 447,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 447,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 447,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 447,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 448,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 449,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 450,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 451,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 451,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 451,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 451,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 451,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 451,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 451,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 451,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 451,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 452,
+            "layer": 8,
+            "type": "slabup"
+        },
+        {
+            "column": 454,
+            "layer": 7,
+            "type": "slabup"
+        },
+        {
+            "column": 455,
+            "layer": 7,
+            "type": "slabup"
+        },
+        {
+            "column": 457,
+            "layer": 6,
+            "type": "slabup"
+        },
+        {
+            "column": 458,
+            "layer": 6,
+            "type": "slabup"
+        },
+        {
+            "column": 460,
+            "layer": 5,
+            "type": "slabup"
+        },
+        {
+            "column": 461,
+            "layer": 5,
+            "type": "slabup"
+        },
+        {
+            "column": 462,
+            "layer": 5,
+            "type": "slabup"
+        },
+        {
+            "column": 466,
+            "layer": 4,
+            "type": "slabup"
+        },
+        {
+            "column": 467,
+            "layer": 4,
+            "type": "slabup"
+        },
+        {
+            "column": 469,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 469,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 469,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 469,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 470,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 470,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 470,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 470,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 469,
+            "layer": 4,
+            "type": "slabdown"
+        },
+        {
+            "column": 470,
+            "layer": 4,
+            "type": "slabdown"
+        },
+        {
+            "column": 471,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 472,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 473,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 474,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 474,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 474,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 477,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 477,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 477,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 474,
+            "layer": 3,
+            "type": "slabdown"
+        },
+        {
+            "column": 475,
+            "layer": 3,
+            "type": "slabdown"
+        },
+        {
+            "column": 476,
+            "layer": 3,
+            "type": "slabdown"
+        },
+        {
+            "column": 477,
+            "layer": 3,
+            "type": "slabdown"
+        },
+        {
+            "column": 478,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 479,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 480,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 481,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 479,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 481,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 483,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 482,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 490,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 491,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 492,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 493,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 494,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 495,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 496,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 497,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 495,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 496,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 498,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 499,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 500,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 501,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 502,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 503,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 504,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 505,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 507,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 506,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 508,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 509,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 503,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 504,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 507,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 508,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 510,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 511,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 512,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 513,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 514,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 522,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 523,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 522,
+            "layer": 5,
+            "type": "spikeR"
+        },
+        {
+            "column": 523,
+            "layer": 5,
+            "type": "spikeR"
+        },
+        {
+            "column": 522,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 523,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 531,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 532,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 533,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 531,
+            "layer": 5,
+            "type": "spikeR"
+        },
+        {
+            "column": 532,
+            "layer": 5,
+            "type": "spikeR"
+        },
+        {
+            "column": 533,
+            "layer": 5,
+            "type": "spikeR"
+        },
+        {
+            "column": 531,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 532,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 533,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 540,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 540,
+            "layer": 5,
+            "type": "spikeR"
+        },
+        {
+            "column": 540,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 548,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 548,
+            "layer": 5,
+            "type": "spikeR"
+        },
+        {
+            "column": 548,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 558,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 559,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 560,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 561,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 562,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 563,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 564,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 564,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 565,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 566,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 567,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 568,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 568,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 568,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 569,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 570,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 571,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 572,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 572,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 572,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 572,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 573,
+            "layer": 3,
+            "type": "slabup"
+        },
+        {
+            "column": 575,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 577,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 579,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 578,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 577,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 576,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 575,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 574,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 573,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 585,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 586,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 594,
+            "layer": 1,
+            "type": "spikeR"
+        },
+        {
+            "column": 594,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 595,
+            "layer": 1,
+            "type": "spikeR"
+        },
+        {
+            "column": 596,
+            "layer": 1,
+            "type": "spikeR"
+        },
+        {
+            "column": 597,
+            "layer": 1,
+            "type": "spikeR"
+        },
+        {
+            "column": 595,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 596,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 597,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 603,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 604,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 614,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 615,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 616,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 617,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 618,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 619,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 620,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 621,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 621,
+            "layer": 2,
+            "type": "slabdown"
+        },
+        {
+            "column": 622,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 623,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 625,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 624,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 626,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 627,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 629,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 630,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 628,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 625,
+            "layer": 3,
+            "type": "slabdown"
+        },
+        {
+            "column": 629,
+            "layer": 4,
+            "type": "slabdown"
+        },
+        {
+            "column": 631,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 633,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 632,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 634,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 635,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 636,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 638,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 637,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 639,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 633,
+            "layer": 5,
+            "type": "slabdown"
+        },
+        {
+            "column": 634,
+            "layer": 5,
+            "type": "slabdown"
+        },
+        {
+            "column": 637,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 637,
+            "layer": 6,
+            "type": "block"
+        },
+        {
+            "column": 639,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 639,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 641,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 641,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 643,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 643,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 643,
+            "layer": 4,
+            "type": "spike"
+        },
+        {
+            "column": 640,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 641,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 642,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 644,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 645,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 646,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 647,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 647,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 648,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 649,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 650,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 651,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 652,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 653,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 654,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 650,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 650,
+            "layer": 2,
+            "type": "spike"
+        },
+        {
+            "column": 653,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 655,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 656,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 657,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 657,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 659,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 658,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 661,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 663,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 664,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 665,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 666,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 667,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 662,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 661,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 659,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 658,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 660,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 674,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 675,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 676,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 674,
+            "layer": 4,
+            "type": "spikeR"
+        },
+        {
+            "column": 675,
+            "layer": 4,
+            "type": "spikeR"
+        },
+        {
+            "column": 676,
+            "layer": 4,
+            "type": "spikeR"
+        },
+        {
+            "column": 674,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 675,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 676,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 686,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 687,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 688,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 689,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 690,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 691,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 692,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 693,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 694,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 695,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 696,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 697,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 698,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 699,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 700,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 701,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 701,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 702,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 703,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 702,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 703,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 704,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 705,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 706,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 707,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 708,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 709,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 707,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 709,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 710,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 711,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 712,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 713,
+            "layer": 0,
+            "type": "slabup"
+        },
+        {
+            "column": 714,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 715,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 716,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 717,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 719,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 719,
+            "layer": 2,
+            "type": "spike"
+        },
+        {
+            "column": 718,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 717,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 720,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 719,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 721,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 722,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 723,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 724,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 725,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 727,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 726,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 721,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 723,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 722,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 724,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 728,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 730,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 729,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 731,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 732,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 733,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 734,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 735,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 739,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 737,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 738,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 736,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 288,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 292,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 296,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 336,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 341,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 368,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 369,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 370,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 371,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 286,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 287,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 289,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 290,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 291,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 293,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 294,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 295,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 297,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 337,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 339,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 340,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 335,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 342,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 334,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 733,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 737,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 726,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 726,
+            "layer": 2,
+            "type": "spike"
+        },
+        {
+            "column": 728,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 731,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 732,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 736,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 632,
+            "layer": 5,
+            "type": "slabdown"
+        },
+        {
+            "column": 734,
+            "layer": 2,
+            "type": "slabup"
+        },
+        {
+            "column": 734,
+            "layer": 3,
+            "type": "spike"
+        },
+        {
+            "column": 738,
+            "layer": 1,
+            "type": "slabup"
+        },
+        {
+            "column": 740,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 740,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 740,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 740,
+            "layer": 7,
+            "type": "block"
+        },
+        {
+            "column": 740,
+            "layer": 11,
+            "type": "block"
+        },
+        {
+            "column": 740,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 740,
+            "layer": 9,
+            "type": "block"
+        },
+        {
+            "column": 740,
+            "layer": 8,
+            "type": "block"
+        },
+        {
+            "column": 10,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 416,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 417,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 418,
+            "layer": 10,
+            "type": "block"
+        },
+        {
+            "column": 283,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 282,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 281,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 280,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 279,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 285,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 331,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 329,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 328,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 330,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 368,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 452,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 454,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 453,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 455,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 456,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 457,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 459,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 460,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 458,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 461,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 462,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 464,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 463,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 465,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 466,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 467,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 468,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 57,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 58,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 54,
+            "layer": 0,
+            "type": "block"
+        },
+        {
+            "column": 54,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 55,
+            "layer": 0,
+            "type": "spike"
+        },
+        {
+            "column": 56,
+            "layer": 0,
+            "type": "spike"
+        }
+    ]
+}

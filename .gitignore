@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Configurações de editores
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.log
+.DS_Store
+
+# Gerações antigas
+generations/generation_*.npz
+
+# Manter o campeão
+!generations/best_agent.npz

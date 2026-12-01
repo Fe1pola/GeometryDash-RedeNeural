@@ -1,0 +1,73 @@
+{
+    "tile_size": 50,
+    "columns": 240,
+    "rows": 240,
+    "ground_top": 575,
+    "tiles": [
+        {
+            "column": 9,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 10,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 11,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 9,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 9,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 9,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 11,
+            "layer": 5,
+            "type": "block"
+        },
+        {
+            "column": 11,
+            "layer": 4,
+            "type": "block"
+        },
+        {
+            "column": 11,
+            "layer": 3,
+            "type": "block"
+        },
+        {
+            "column": 8,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 7,
+            "layer": 2,
+            "type": "block"
+        },
+        {
+            "column": 12,
+            "layer": 1,
+            "type": "block"
+        },
+        {
+            "column": 13,
+            "layer": 2,
+            "type": "block"
+        }
+    ]
+}
